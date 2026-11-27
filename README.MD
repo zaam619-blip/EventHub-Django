@@ -2,15 +2,27 @@
 
 EventHub is a complete web application built with **Django** for managing events, categories, and attendee registrations.
 
-## Group Members & Responsibilities
-1. **Omar Clraxmaan Omar** — Django Setup, Project Structure, & URL Routing
-2. **Ugbad Ali Mahamed** — Database Design, Models (`Event`, `Category`, `Participant`), & Migrations
-3. **Landna Maxamed Maxamud** — Frontend Design, HTML Templates, Navigation Bar, & Custom CSS
-4. **Samira Maxamed Adani** — Participant Registration & Booking, Form Validation, & Status Messages
-5. **Cabdikhaliq Maxamuud Japane** — Events CRUD Operations, Search & Category Filtering, & Documentation
+## Developer
+- **Developed by:** Samiira Mahamed Adaani
+
+## Features
+- **Full CRUD Operations:** Create, read, update, and delete events.
+- **Category & Search Filtering:** Filter events by category or search by title, location, and organizer.
+- **Booking & Validation:** Register participants for specific events with duplicate-booking prevention and success/error notifications.
+- **Responsive UI:** Built with HTML5, CSS3, and Bootstrap.
 
 ## How to Run Locally
-1. Clone the repository: `git clone https://github.com`
-2. Activate virtual environment: `venv\Scripts\activate`
-3. Run migrations: `python manage.py migrate`
-4. Start server: `python manage.py runserver`
+1. Clone the repository:
+   ```bash
+   git clone https://github.com
+   cd EventHub-Django
+   ```
+2. Activate virtual environment:
+   ```bash
+   venv\Scripts\activate
+   ```
+3. Run migrations and start server:
+   ```bash
+   python manage.py migrate
+   python manage.py runserver
+   ```
